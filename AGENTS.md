@@ -109,3 +109,9 @@ CLI parse (cli.rs)
 ### Error model
 
 Functions return `Result<_, miette::Report>` or custom error enums (`ProjectError`, `ValidateError`, `RouterError`, `EngineError`) that implement `miette::Diagnostic` for rich error reports with help text.
+
+## Constitution layout
+
+Framework v0.1.0 and constitution schema v2 renamed Stage 1 from `prd` to `product`. Use `.constitution/product/` for current operational references. A live machine-readable `prd` reference on a current branch indicates an incomplete migration.
+
+Preserve historical references to `prd` in evidence, completed-epic narratives, interviews, audit reports, changelog prose, commit messages and Git history.
