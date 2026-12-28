@@ -1,6 +1,6 @@
 # Architecture Strategy
 
-> **PRD alignment:** BD-1/BD-2 were updated in PRD v0.1.1 to reflect deploy-first (project scope default). See `.constitution/prd/capabilities.yaml`.
+> **PRD alignment:** BD-1/BD-2 were updated in PRD v0.1.1 to reflect deploy-first (project scope default). See `.constitution/product/capabilities.yaml`.
 
 ## Architectural Pattern
 

@@ -98,7 +98,7 @@ closeout:
       text: "EPIC-J (github#33): init project applies the documented claude, opencode harness default when no interactive prompt is shown."
   candidate_terms: []
   routed_upstream:
-    - stage: prd
+    - stage: product
       item: "CAP-013 says init scaffolds 'a harnesses/ directory', but since v0.2.0 the init project scaffold no longer creates one (CHANGELOG v0.2.0, Custom Harnesses On-Demand). It can't be settled until the statement matches the scaffold."
     - stage: architecture
       item: "No architecture flow covers init/scaffolding (CAP-013, CAP-014); EPIC-J tickets carry flows: []."

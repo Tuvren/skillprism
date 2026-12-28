@@ -2,7 +2,7 @@ date: 2026-10-07
 commit: dda500f
 epics: [J]
 routed:
-  - stage: prd
+  - stage: product
     item: "CAP-013 says init scaffolds 'a harnesses/ directory', but since v0.2.0 the init project scaffold no longer creates one (CHANGELOG v0.2.0, Custom Harnesses On-Demand). It can't be settled until the statement matches the scaffold."
     from: J
   - stage: architecture

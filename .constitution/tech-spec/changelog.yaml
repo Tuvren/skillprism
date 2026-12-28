@@ -5,7 +5,7 @@ entries:
       - "Declared live-verification recipes that run the built binary. The docs site and the npm launcher are not local recipes."
       - "Added a sidecar for installed.yaml. No contract is pinned, because no epics are active."
     upstream:
-      prd: v1.0.0
+      product: v1.0.0
       architecture: v1.0.0
     by: stage
   - version: v1.0.1
@@ -15,28 +15,28 @@ entries:
       - "The domain-model prose is the companion and is a historical sketch, not a field-accurate mirror. It points at src."
       - "Aligned the schemas with the deserializers after the move."
     upstream:
-      prd: v1.0.0
+      product: v1.0.0
       architecture: v1.0.0
     by: patch-lane
   - version: v1.0.0
     date: 2026-09-24
     changed: ["Replaced the markdown constitution with structured records."]
     upstream:
-      prd: v1.0.0
+      product: v1.0.0
       architecture: v1.0.0
     by: migrate
   - version: v0.11.2
     date: 2026-09-24
     changed: ["guidelines.md: layout harnesses marked exists: false"]
     upstream:
-      prd: v0.2.1
+      product: v0.2.1
       architecture: v0.2.3
     by: derive
   - version: v0.11.1
     date: 2026-09-24
     changed: [Pinned the bill of materials to Cargo.lock and dropped policy rows that the migrator had stored as packages, Set verification commands from the project commands that resolve in this environment, "Set sidecar flows and surfaces. Raw artifacts stay beside their sidecars for the upgrade's artifact phase", Renumbered ADR front matter to four digits so the schema accepts the ids]
     upstream:
-      prd: v0.2.1
+      product: v0.2.1
       architecture: v0.2.3
     by: migrate
   - version: v0.11.0

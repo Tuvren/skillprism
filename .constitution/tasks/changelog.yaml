@@ -6,7 +6,7 @@ entries:
       - "feat: match skills CLI install paths and lifecycle flags (c092b75, fast lane)"
     fast_lane_through: c092b7584e004460ac5010ffb2c3dad7565616b5
     upstream:
-      prd: v1.0.0
+      product: v1.0.0
       architecture: v1.0.0
       tech-spec: v1.0.2
   - version: v2.1.4
@@ -22,7 +22,7 @@ entries:
     by: reconcile
     fast_lane_through: 7d43400190d3e883e5d18d93ce51f24d4792616e
     upstream:
-      prd: v1.0.0
+      product: v1.0.0
       architecture: v1.0.0
       tech-spec: v1.0.2
   - version: v2.1.3
@@ -44,7 +44,7 @@ entries:
       - "EPIC-L (github#34): yaml_str filter for frontmatter values, scaffolds/examples/docs migrated, build rejects invalid rendered frontmatter, and built-in JSON manifests use tojson with a JSON check before any write."
     fast_lane_through: 33b09d4661efa7f99e5f7e989adcbdc3f272a5b6
     upstream:
-      prd: v1.0.0
+      product: v1.0.0
       architecture: v1.0.0
       tech-spec: v1.0.2
   - version: v2.1.2
@@ -59,7 +59,7 @@ entries:
       - "EPIC-K (github#31): config errors distinguish YAML syntax from schema problems, name the field and location, and render through miette's graphical reporter; the quickstart no longer shows the rejected name field."
     fast_lane_through: f10906a5276012282aa0ada0800d1c7d301a730f
     upstream:
-      prd: v1.0.0
+      product: v1.0.0
       architecture: v1.0.0
       tech-spec: v1.0.2
   - version: v2.1.1
@@ -74,7 +74,7 @@ entries:
       - "EPIC-J (github#33): init project applies the documented claude, opencode harness default when no interactive prompt is shown."
     fast_lane_through: dda500f53e3d88dbcee24d9e46f7e87e3ee1cf9e
     upstream:
-      prd: v1.0.0
+      product: v1.0.0
       architecture: v1.0.0
       tech-spec: v1.0.2
   - version: v2.1.0
@@ -91,7 +91,7 @@ entries:
       - "Breaking-change documentation is required in the Unreleased Changed section as well as Fixed: SKP-L003 rejects invalid rendered frontmatter and present name/description values that parse as non-strings; migrate interpolations to | yaml_str. SKP-L004 rejects invalid aggregated JSON from hand-quoted custom manifest templates; migrate to | tojson without surrounding quotes and remove the rejected format: json key from the docs example."
       - "By ruling, SKP-M002 keys schema URLs to the config format version (skillprism: '1', /schema/v1/), rather than release versions. A breaking config format adds /schema/v2/ while /schema/v1/ remains published. Its verification includes cargo test for the published $id assertions in tests/schemas.rs."
     upstream:
-      prd: v1.0.0
+      product: v1.0.0
       architecture: v1.0.0
       tech-spec: v1.0.2
     by: stage
@@ -99,7 +99,7 @@ entries:
     date: 2026-09-24
     changed: ["Replaced the markdown constitution with structured records."]
     upstream:
-      prd: v1.0.0
+      product: v1.0.0
       architecture: v1.0.0
       tech-spec: v1.0.0
     by: migrate
@@ -107,7 +107,7 @@ entries:
     date: 2026-09-24
     changed: ["Set the project acronym to SKP. Per-epic prefixes cannot satisfy the ticket-id rule, which requires one acronym", Renamed completed ticket ids from their epic prefix to SKP-<epic><nnn>. The old ids remain in git history, "Recorded epic dependencies from the epic headers: B on A, C on B, F on D, G on F, H on G, I on H. E states no code dependency", Set scope paths from the modules each epic delivered. Estimates stay migrated and are not copied from actuals]
     upstream:
-      prd: v0.2.1
+      product: v0.2.1
       architecture: v0.2.3
       tech-spec: v0.11.1
     by: migrate
@@ -116,7 +116,7 @@ entries:
     changed: ["- Epic H restructured: Removed RELS-H001 (license — externally completed in commit 79c4211 as Apache 2.0). Renumbered remaining tickets and added 5 new items. - 8 active tickets, 13 total story points - New scope: - RELS-H004 — CLI help polish (2 SP) - RELS-H005 — Man page generation (1 SP) - RELS-H006 — Release CI workflow (3 SP) - RELS-H007 — User-facing CHANGELOG (1 SP) - RELS-H008 — Cargo publish readiness (2 SP) - Preserved scope: - RELS-H001 — Shell completions (2 SP, was H002) - RELS-H002 — --dry-run alias (1 SP, was H003) - RELS-H003 — .gitignore polish (1 SP, was H004) - Wave 1: H001, H002, H003, H006 (fully parallel). Wave 2: H004, H005 (after H001/H002). Wave 3: H007, H008 (final) - Total delivery trajectory: 75 SP completed + 13 SP active = 88 SP"]
     by: migrate
     upstream:
-      prd: v0.1.0
+      product: v0.1.0
       architecture: v0.1.0
       tech-spec: v0.1.0
   - version: v0.12.0

@@ -13,7 +13,7 @@ assumption: "Migrated; the decision's ruling reference was not found in the stat
 
 Epic I (Distribution CLI) introduces the `add` and `update` commands, which fetch skill sources from remote repositories and require network access. This conflicts with two upstream decisions:
 
-- `.constitution/prd/constraints.yaml` NFC-02: no bundled language runtime and no bundled network client, amended to allow a source-control client for distribution commands only.
+- `.constitution/product/constraints.yaml` NFC-02: no bundled language runtime and no bundled network client, amended to allow a source-control client for distribution commands only.
 - `.constitution/architecture/strategy.md` line 24 "No network, no daemon, no IPC" (now amended in v0.2.2 to allow network access for distribution commands only).
 
 The spike at `.constitution/spikes/SPK-SKP-I001.md` was conducted to determine the fetch methodology. The spike grounded its recommendation in the actual implementation of Vercel's `skills` CLI (https://github.com/vercel-labs/skills) and concluded that shelling out to `git` directly is the right approach: it matches Vercel's two-year production track record, adds zero new Rust dependencies, and supports the full git URL space (private SSH-key repos, GitLab, self-hosted, refs, subpaths).
